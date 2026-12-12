@@ -30,8 +30,10 @@ All characters in words[i] and order are English lowercase letters.
 Solution:
 1. Hashing
 First, we store each character's rank order in a hash map using the alien dictionary. Then we compare each pair of adjacent words in the inpur words array to check their order using the rank map. If any word comes later but should appear earlier, return false — else everything's good.
-https://youtu.be/gYpcp_e1rXM?t=234
+
 Time: O(NK), Space: O(1) (map size is fixed  at 26), K = avg len of word
+
+https://youtu.be/gYpcp_e1rXM?t=234
 '''
 from typing import List
 from collections import defaultdict

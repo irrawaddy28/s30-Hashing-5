@@ -49,10 +49,12 @@ The 2nd mismatch (d != b) is at index 2. Does this imply that d comes before b i
 ONLY at the FIRST mismatch can we know the correct lexicograph ordering of characters.
 
 Coming back to the problem, from the graph, we count the incoming edges (indegrees) and start BFS with nodes having zero indegree. As we process, we append characters to the result and reduce indegrees of neighbors.
-https://youtu.be/gYpcp_e1rXM?t=1796
 
 Let N = no. of words in the input list 'words' and K = avg length of word in the input list, V = no. of vertices in the adjacent list, E = no. of edges
 TC: O(NK + V+E) = O(NK), SC: O(1)
+
+https://youtu.be/gYpcp_e1rXM?t=1796 (RK)
+https://youtu.be/7HKnPY52JSE?t=1343 (JS, up to the next 20 min)
 
 '''
 from typing import List
